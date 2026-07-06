@@ -912,6 +912,7 @@ public partial class CoreConfigV2rayService
 
     private (Mask4Ray tcpFragment, Mask4Ray udpNoise) BuildFragmentsMasks()
     {
+        var configType = _config.Fragment4RayItem?.Type.NullIfEmpty() ?? "fragment";
         var configPackets = _config.Fragment4RayItem?.Packets.NullIfEmpty() ?? "tlshello";
         var configLength = _config.Fragment4RayItem?.Length.NullIfEmpty() ?? "50-100";
         var configDelay = _config.Fragment4RayItem?.Interval.NullIfEmpty() ?? "10-20";
@@ -926,7 +927,7 @@ public partial class CoreConfigV2rayService
 
         var fragmentMask = new Mask4Ray
         {
-            type = "fragment",
+            type = configType,
             settings = new MaskSettings4Ray
             {
                 packets = configPackets,

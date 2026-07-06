@@ -26,6 +26,7 @@ public class OptionSettingViewModel : MyReactiveObject
     [Reactive] public int? HyDownMbps { get; set; }
     [Reactive] public bool EnableFragment { get; set; }
     [Reactive] public bool EnableFinalFragment { get; set; }
+    [Reactive] public string FragmentType { get; set; }
     [Reactive] public string FragmentPackets { get; set; }
     [Reactive] public string FragmentLength { get; set; }
     [Reactive] public string FragmentInterval { get; set; }
@@ -167,6 +168,7 @@ public class OptionSettingViewModel : MyReactiveObject
         HyDownMbps = _config.HysteriaItem.DownMbps;
         EnableFragment = _config.CoreBasicItem.EnableFragment;
         EnableFinalFragment = _config.CoreBasicItem.EnableFinalFragment;
+        FragmentType = _config.Fragment4RayItem?.Type;
         FragmentPackets = _config.Fragment4RayItem?.Packets;
         FragmentLength = _config.Fragment4RayItem?.Length;
         FragmentInterval = _config.Fragment4RayItem?.Interval;
@@ -372,6 +374,7 @@ public class OptionSettingViewModel : MyReactiveObject
         }
         _config.CoreBasicItem.EnableFragment = EnableFragment;
         _config.CoreBasicItem.EnableFinalFragment = EnableFinalFragment;
+        _config.Fragment4RayItem.Type = FragmentType;
         _config.Fragment4RayItem.Packets = FragmentPackets;
         _config.Fragment4RayItem.Length = FragmentLength;
         _config.Fragment4RayItem.Interval = FragmentInterval;

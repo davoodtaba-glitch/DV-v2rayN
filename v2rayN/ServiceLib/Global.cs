@@ -421,6 +421,12 @@ public class Global
         "1-5"
     ];
 
+    public static readonly List<string> FragmentTypeOptions =
+    [
+        "fragment",
+        "noise"
+    ];
+
     public static readonly List<string> UserAgent =
     [
         "chrome",

@@ -828,15 +828,15 @@ public class Utils
         try
         {
             return blFull
-                ? $"{Global.AppName} - V{GetVersionInfo()} - {RuntimeInformation.ProcessArchitecture}"
-                : $"{Global.AppName}/{GetVersionInfo()}";
+                ? $"Bla version - V{GetVersionInfo()} - {RuntimeInformation.ProcessArchitecture}"
+                : $"Bla version/{GetVersionInfo()}";
         }
         catch (Exception ex)
         {
             Logging.SaveLog(_tag, ex);
         }
 
-        return Global.AppName;
+        return "Bla version";
     }
 
     public static string GetVersionInfo()

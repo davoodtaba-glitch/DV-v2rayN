@@ -1107,6 +1107,12 @@
   <data name="TbSettingsFragmentPackets" xml:space="preserve">
     <value>Fragment Packets</value>
   </data>
+  <data name="TbSettingsFragmentType" xml:space="preserve">
+    <value>Fragment Type</value>
+  </data>
+  <data name="TbSettingsFragmentTypeTip" xml:space="preserve">
+    <value>Type of mask: fragment (TLS record fragmentation) or noise (UDP padding)</value>
+  </data>
   <data name="TbSettingsFragmentPacketsTip" xml:space="preserve">
     <value>Packets to fragment: tlshello (TLS ClientHello) or 1-1 to 1-5 (first N TCP packets)</value>
   </data>

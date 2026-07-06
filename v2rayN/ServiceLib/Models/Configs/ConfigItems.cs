@@ -246,6 +246,7 @@ public class CheckUpdateItem
 [Serializable]
 public class Fragment4RayItem
 {
+    public string? Type { get; set; }
     public string? Packets { get; set; }
     public string? Length { get; set; }
     public string? Interval { get; set; }
