@@ -56,7 +56,7 @@ Download `v2rayN-win-x64.zip` from this release:
 Extract the contents and **copy all files into the folder from Step 2**, replacing the existing files. This keeps all core files while upgrading the GUI with fragment TLS features.
 
 > [!TIP]
-> **Recommended approach:** Download the full v2rayN release first (includes all cores and geo files), then overlay this build on top. You get the complete experience with added fragment TLS support.
+> **Recommended approach:** Download the full v2rayN release first (includes all cores and geo files), then override this build on top. You get the complete experience with added fragment TLS support.
 
 ---
 
