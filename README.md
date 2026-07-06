@@ -19,11 +19,34 @@ Based on [v2rayN](https://github.com/2dust/v2rayN) by 2dust.
 
 ---
 
-## Download
+## Installation
 
-Download the latest release from your fork:
+### Step 1: Install .NET 10.0 Runtime
 
-[https://github.com/davoodtaba-glitch/DV-v2rayN/releases](https://github.com/davoodtaba-glitch/DV-v2rayN/releases)
+This build requires the .NET 10.0 Desktop Runtime. Download and install it from:
+
+**https://dotnet.microsoft.com/download/dotnet/10.0**
+
+Select **Desktop Runtime** for your platform (Windows x64 recommended).
+
+### Step 2: Download Full v2rayN Release
+
+Download the **complete v2rayN release** (which includes Xray core, sing-box core, and all required files) from the original repo:
+
+**https://github.com/2dust/v2rayN/releases**
+
+Download the latest `v2rayN-windows-64.zip` (or your platform version) and extract it to a folder.
+
+### Step 3: Replace with Bla version
+
+Download the `v2rayN-win-x64.zip` from our release:
+
+**https://github.com/davoodtaba-glitch/DV-v2rayN/releases**
+
+Extract the contents and **copy all files into the folder from Step 2**, replacing the existing files. This keeps all the core files (Xray, sing-box, geo files, etc.) while upgrading the GUI with fragment TLS features.
+
+> [!TIP]
+> **Why this approach?** The official v2rayN release includes Xray core, sing-box core, GeoIP/GeoSite files, and other resources (~200MB). This repo only contains the modified GUI build (~20MB). By downloading the full release first and then overlaying this build, you get everything you need in one place.
 
 ---
 
