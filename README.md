@@ -47,7 +47,7 @@ Download the latest `v2rayN-windows-64.zip` (or your platform version) and extra
 
 > This step is important — the official release contains all the core binaries (Xray, sing-box), geo data files, and other resources you need.
 
-### Step 3: Overlay This Fragment Build
+### Step 3: Override This Fragment Build
 
 Download `v2rayN-win-x64.zip` from this release:
 
